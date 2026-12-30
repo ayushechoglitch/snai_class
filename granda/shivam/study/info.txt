@@ -1,0 +1,3 @@
+my name is ayush nagar
+age = 18
+city - kota 
